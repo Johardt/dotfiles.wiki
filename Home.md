@@ -13,5 +13,5 @@ In any way, this setup also installs the most important GUI programs for every d
 In the chapters below, you can find detailed guides on the installation process, as well as quick overview of the tools you can make use of regularly, and links to more detailed documentation of all tools that are not trivial.
 
 ## Chapters
-- Installation
-- Packages
+- [Installation](https://github.com/Johardt/dotfiles/wiki/Installation)
+- [Packages](https://github.com/Johardt/dotfiles/wiki/Packages)
